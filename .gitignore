@@ -1,0 +1,14 @@
+# archivos del sistema
+.DS_Store
+
+# logs
+*.log
+
+# backups
+*.bak
+
+# node (por si usas scripts JS)
+node_modules/
+
+# configs locales sensibles
+.env
